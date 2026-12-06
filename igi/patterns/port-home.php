@@ -14,7 +14,7 @@
 
   
   <section data-dc-tpl="15" id="main" style="position: relative; min-height: clamp(540px, 82vh, 760px); padding-top: clamp(104px, 12vh, 128px); display: flex; align-items: flex-end; background: rgb(23, 18, 14);">
-    <img data-dc-tpl="16" fetchpriority="high" decoding="async" src="https://innovativeglobalimpact.org/wp-content/uploads/2026/11/home-hero-opt.jpg" alt="Hillside adobe village in Ghor province against the high-desert mountains" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
+    <img data-dc-tpl="16" fetchpriority="high" decoding="async" src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-children-tap.jpg" alt="A smiling boy and a girl in traditional Afghan dress collect clean water at a newly built IGI tap stand in Ghor" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 55% 42%;">
     <div data-dc-tpl="17" style="position: absolute; inset: 0px; background: linear-gradient(rgba(23, 18, 14, 0.66) 0%, rgba(23, 18, 14, 0.22) 32%, rgba(23, 18, 14, 0.62) 64%, rgba(23, 18, 14, 0.96) 100%);"></div>
     <div data-dc-tpl="18" style="position: relative; width: 100%; max-width: 1280px; margin: 0px auto; padding: 0px clamp(20px, 5vw, 56px) clamp(48px, 6vw, 84px);">
       <div data-dc-tpl="19" data-rev="" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: clamp(11px, 1.1vw, 12.5px); letter-spacing: 0.18em; text-transform: uppercase; color: rgb(237, 230, 218); margin-bottom: 22px;">Building sustainable local economies</div>
@@ -34,25 +34,31 @@
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: clamp(28px, 3.4vw, 48px);">
         <div>
           <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 18px;">Campaigns</div>
-          <h2 style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(28px, 4vw, 50px); line-height: 1.04; letter-spacing: -0.01em; color: rgb(36, 28, 23); max-width: 15em;">Three pilots you can fund today.</h2>
+          <h2 style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(28px, 4vw, 50px); line-height: 1.04; letter-spacing: -0.01em; color: rgb(36, 28, 23); max-width: 15em;">Three pilots. Real, measured impact.</h2>
         </div>
         <a href="/donate/" class="scp2" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: rgb(99, 90, 80); text-decoration: none; border-bottom: 1.5px solid rgb(201, 188, 168); padding-bottom: 6px;">Ways to give →</a>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(16px, 2vw, 26px);">
 
-        <a href="/donate/" class="scp5" style="text-decoration: none; display: flex; flex-direction: column; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 10px; overflow: hidden;">
-          <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/09/Image-3-1024x768.jpeg" alt="Children beside rows of water jerrycans in Ghor" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+        <a href="/our-work/" class="scp5" style="text-decoration: none; display: flex; flex-direction: column; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 10px; overflow: hidden;">
+          <div style="position: relative;">
+            <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-family-home-tap.jpg" alt="A family fills a jerrycan with clean water at a tap beside their home in Ghor" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+            <span style="position: absolute; top: 12px; left: 12px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(251, 247, 240); background: rgba(31, 92, 60, 0.92); padding: 6px 11px; border-radius: 999px;">✓ Delivered</span>
+          </div>
           <div style="display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2vw, 28px);">
             <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Water · Tappa-e-Shahida, Ghor</div>
-            <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">She lost her baby carrying water</h3>
-            <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">In Tappa-e-Shahida village in Ghor, 90 to 100 families share one unreliable water source at the bottom of a steep path. One mother lost her baby making that climb.</p>
+            <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">Clean water, delivered</h3>
+            <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">The solar-powered network is complete and handed over. Water now runs from taps beside people's homes — 90+ families no longer climb a steep, icy path to carry it.</p>
             <div style="flex: 1;"></div>
-            <span class="scp3" style="display: inline-flex; align-items: center; gap: 7px; margin-top: 20px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(36, 28, 23);">Support this →</span>
+            <span class="scp3" style="display: inline-flex; align-items: center; gap: 7px; margin-top: 20px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(36, 28, 23);">See the impact →</span>
           </div>
         </a>
 
         <a href="/donate/" class="scp6" style="text-decoration: none; display: flex; flex-direction: column; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 10px; overflow: hidden;">
-          <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/09/attar-2-1024x683.jpg" alt="A women's collective harvesting roses for natural attar in Nangarhar" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+          <div style="position: relative;">
+            <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/09/attar-2-1024x683.jpg" alt="A women's collective harvesting roses for natural attar in Nangarhar" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+            <span style="position: absolute; top: 12px; left: 12px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(251, 247, 240); background: rgba(36, 28, 23, 0.82); padding: 6px 11px; border-radius: 999px;">● In progress</span>
+          </div>
           <div style="display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2vw, 28px);">
             <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Opportunity · Nangarhar</div>
             <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">Where poverty becomes opportunity</h3>
@@ -62,14 +68,17 @@
           </div>
         </a>
 
-        <a href="/donate/" class="scp7" style="text-decoration: none; display: flex; flex-direction: column; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 10px; overflow: hidden;">
-          <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/09/hospital-1-1024x577.jpg" alt="A health worker in a newborn care ward in Ghor" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+        <a href="/our-work/" class="scp7" style="text-decoration: none; display: flex; flex-direction: column; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 10px; overflow: hidden;">
+          <div style="position: relative;">
+            <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/10/maternity-ward-equipped-scaled.jpg" alt="A maternity and newborn ward in Ghor equipped with new medical devices handed over by IGI" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block;">
+            <span style="position: absolute; top: 12px; left: 12px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(251, 247, 240); background: rgba(31, 92, 60, 0.92); padding: 6px 11px; border-radius: 999px;">✓ Delivered</span>
+          </div>
           <div style="display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2vw, 28px);">
             <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Survival · Ghor</div>
-            <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">When birth becomes survival</h3>
-            <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">Off-grid warmers and solar-supported oxygen keep newborn care running when the power fails.</p>
+            <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">Newborn care, equipped</h3>
+            <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">Essential equipment is installed and handed over to the maternity and newborn unit — so babies get warmth, oxygen and emergency care even when the power fails.</p>
             <div style="flex: 1;"></div>
-            <span class="scp3" style="display: inline-flex; align-items: center; gap: 7px; margin-top: 20px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(36, 28, 23);">Support this →</span>
+            <span class="scp3" style="display: inline-flex; align-items: center; gap: 7px; margin-top: 20px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(36, 28, 23);">See the impact →</span>
           </div>
         </a>
 
@@ -134,8 +143,8 @@
   <section style="background: rgb(23, 18, 14); padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 56px);">
     <div style="max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: clamp(24px, 3vw, 44px);">
       <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">3</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">Flagship pilots</div></div>
-      <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">63</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">Families in the water pilot</div></div>
-      <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">$38K</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">To fund all three pilots</div></div>
+      <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">2</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">Delivered &amp; handed over</div></div>
+      <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">90+</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">Families reached with clean water</div></div>
       <div style="border-top: 2px solid rgba(201, 188, 168, 0.4); padding-top: 18px;"><div style="font-family: Newsreader, serif; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: rgb(251, 247, 240);">100%</div><div style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(179, 167, 148); margin-top: 12px;">Locally led &amp; delivered</div></div>
     </div>
   </section>
@@ -163,6 +172,45 @@
   </section>
 
   
+  <!-- PARTNERS -->
+  <style>
+    .igi-partners{background:rgb(250,248,244);padding:clamp(52px,6vw,88px) 0;overflow:hidden;}
+    .igi-partners__head{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,56px) clamp(28px,3vw,42px);}
+    .igi-partners__eyebrow{font-family:'Spline Sans Mono',monospace;font-size:12.5px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:rgb(99,90,80);margin-bottom:14px;}
+    .igi-partners__title{font-family:Newsreader,serif;font-weight:400;font-size:clamp(25px,3.2vw,40px);line-height:1.08;letter-spacing:-0.01em;color:rgb(36,28,23);margin:0;max-width:18em;}
+    .igi-partners__sub{font-size:clamp(15px,1.4vw,17px);line-height:1.55;color:rgb(106,95,83);margin:14px 0 0;max-width:40em;}
+    .igi-partners__vp{position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);}
+    .igi-partners__track{display:flex;gap:clamp(16px,2vw,26px);width:max-content;padding:4px clamp(20px,5vw,56px);animation:igi-marquee 34s linear infinite;}
+    .igi-partners__vp:hover .igi-partners__track{animation-play-state:paused;}
+    .igi-partner{flex:0 0 auto;width:230px;height:134px;background:#fff;border:1px solid rgb(228,216,198);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-decoration:none;padding:16px;transition:box-shadow .2s,transform .2s,border-color .2s;}
+    .igi-partner:hover{box-shadow:0 10px 28px rgba(36,28,23,0.10);transform:translateY(-3px);border-color:rgb(201,188,168);}
+    .igi-partner img{max-height:48px;max-width:160px;width:auto;object-fit:contain;filter:grayscale(1);opacity:0.75;transition:filter .2s,opacity .2s;}
+    .igi-partner:hover img{filter:grayscale(0);opacity:1;}
+    .igi-partner__word{font-family:Newsreader,serif;font-size:24px;line-height:1.05;color:rgb(36,28,23);text-align:center;}
+    .igi-partner__name{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:rgb(140,125,106);}
+    @keyframes igi-marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+    @media (prefers-reduced-motion: reduce){.igi-partners__track{animation:none;flex-wrap:wrap;justify-content:center;width:auto;}.igi-partners__vp{-webkit-mask-image:none;mask-image:none;}}
+  </style>
+  <section class="igi-partners" aria-label="Our partners">
+    <div class="igi-partners__head">
+      <div class="igi-partners__eyebrow">Our partners</div>
+      <h2 class="igi-partners__title">Built together with partners who back local change.</h2>
+      <p class="igi-partners__sub">We work alongside mission-aligned companies and organizations to turn pilots into lasting local economies.</p>
+    </div>
+    <div class="igi-partners__vp">
+      <div class="igi-partners__track">
+        <a class="igi-partner" href="https://www.aseelapp.com" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-aseel.png" alt="Aseel logo" loading="lazy"><span class="igi-partner__name">Aseel</span></a>
+        <a class="igi-partner" href="https://unisfere.com" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-unisfere.png" alt="Unisfere logo" loading="lazy"><span class="igi-partner__name">Unisfere</span></a>
+        <a class="igi-partner" href="https://nixaa.co" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-nixaa.png" alt="Nixaa Group logo" loading="lazy"><span class="igi-partner__name">Nixaa Group</span></a>
+        <a class="igi-partner" href="https://www.instagram.com/orzalanatural" target="_blank" rel="noopener"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
+        <a class="igi-partner" href="https://www.aseelapp.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-aseel.png" alt="" loading="lazy"><span class="igi-partner__name">Aseel</span></a>
+        <a class="igi-partner" href="https://unisfere.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-unisfere.png" alt="" loading="lazy"><span class="igi-partner__name">Unisfere</span></a>
+        <a class="igi-partner" href="https://nixaa.co" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-nixaa.png" alt="" loading="lazy"><span class="igi-partner__name">Nixaa Group</span></a>
+        <a class="igi-partner" href="https://www.instagram.com/orzalanatural" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
+      </div>
+    </div>
+  </section>
+
   <section data-dc-tpl="117" style="background: rgb(228, 216, 198); padding: clamp(56px, 7vw, 96px) clamp(20px, 5vw, 56px);">
     <div data-dc-tpl="118" style="max-width: 1280px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: clamp(28px, 5vw, 72px); align-items: flex-start;">
       <div data-dc-tpl="119" style="flex: 1 1 380px; min-width: min(100%, 380px);">
