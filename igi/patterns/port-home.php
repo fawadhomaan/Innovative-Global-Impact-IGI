@@ -87,6 +87,63 @@
   </section>
 
 
+  <!-- FIELD VIDEOS -->
+  <style>
+    .igi-vids{background:rgb(23,18,14);padding:clamp(56px,7vw,104px) clamp(20px,5vw,56px);}
+    .igi-vids__wrap{max-width:1180px;margin:0 auto;}
+    .igi-vids__eyebrow{font-family:'Spline Sans Mono',monospace;font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgb(237,230,218);margin-bottom:18px;}
+    .igi-vids__title{font-family:Newsreader,serif;font-weight:400;font-size:clamp(28px,3.8vw,48px);line-height:1.06;letter-spacing:-.01em;color:rgb(251,247,240);margin:0;max-width:16em;}
+    .igi-vids__sub{font-size:clamp(15px,1.4vw,17px);line-height:1.6;color:rgb(194,182,164);margin:16px 0 0;max-width:42em;}
+    .igi-vids__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(18px,2.4vw,30px);margin-top:clamp(36px,4.5vw,56px);}
+    .igi-vid{display:block;width:100%;text-align:left;background:transparent;border:none;padding:0;cursor:pointer;color:inherit;}
+    .igi-vid__frame{display:block;position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(201,188,168,.18);}
+    .igi-vid__frame img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transition:opacity .25s,transform .4s;}
+    .igi-vid:hover .igi-vid__frame img{opacity:1;transform:scale(1.03);}
+    .igi-vid__play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+    .igi-vid__play i{width:72px;height:72px;border-radius:999px;background:rgba(250,248,244,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .2s,background .2s;}
+    .igi-vid:hover .igi-vid__play i{transform:scale(1.08);background:#fff;}
+    .igi-vid__cap{display:block;margin-top:16px;}
+    .igi-vid__k{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgb(179,167,148);}
+    .igi-vid__t{display:block;font-family:Newsreader,serif;font-size:clamp(19px,2vw,23px);line-height:1.2;color:rgb(251,247,240);margin-top:6px;}
+    .igi-vid iframe{width:100%;height:100%;border:0;display:block;}
+  </style>
+  <section class="igi-vids" aria-label="Field videos">
+    <div class="igi-vids__wrap">
+      <div class="igi-vids__eyebrow">From the field</div>
+      <h2 class="igi-vids__title">Watch the water reach home.</h2>
+      <p class="igi-vids__sub">The solar-powered network is built, handed over, and running. See the day it opened &mdash; and what a tap at home means for one family in Feroz Koh.</p>
+      <div class="igi-vids__grid">
+        <div class="igi-vid" role="button" tabindex="0" data-vimeo="1253504180" aria-label="Play video: the handover ceremony">
+          <span class="igi-vid__frame"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/video-poster-ceremony.jpg" alt="Water project handover ceremony in Ghor" loading="lazy"><span class="igi-vid__play"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="rgb(36,28,23)" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></i></span></span>
+          <span class="igi-vid__cap"><span class="igi-vid__k">Ceremony</span><span class="igi-vid__t">The handover, with the community</span></span>
+        </div>
+        <div class="igi-vid" role="button" tabindex="0" data-vimeo="1253504178" aria-label="Play video: her own tap">
+          <span class="igi-vid__frame"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/video-poster-her-own-tap.jpg" alt="A family receives their own water tap in Feroz Koh, Ghor" loading="lazy"><span class="igi-vid__play"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="rgb(36,28,23)" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></i></span></span>
+          <span class="igi-vid__cap"><span class="igi-vid__k">A family&rsquo;s story</span><span class="igi-vid__t">Her own tap &mdash; Feroz Koh</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function(){
+    function play(el){
+      var id=el.getAttribute('data-vimeo');
+      var frame=el.querySelector('.igi-vid__frame');
+      if(!frame||frame.querySelector('iframe'))return;
+      var ifr=document.createElement('iframe');
+      ifr.src='https://player.vimeo.com/video/'+id+'?autoplay=1&byline=0&title=0&portrait=0';
+      ifr.setAttribute('allow','autoplay; fullscreen; picture-in-picture');
+      ifr.setAttribute('allowfullscreen','');
+      ifr.setAttribute('title','IGI field video');
+      frame.innerHTML='';frame.appendChild(ifr);
+    }
+    document.querySelectorAll('.igi-vid[data-vimeo]').forEach(function(el){
+      el.addEventListener('click',function(){play(el);});
+      el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play(el);}});
+    });
+  })();
+  </script>
+
   <section data-dc-tpl="27" style="background: rgb(250, 248, 244); padding: clamp(28px, 3.5vw, 48px) clamp(20px, 5vw, 56px) clamp(60px, 8vw, 120px);">
     <div data-dc-tpl="28" style="max-width: 1180px; margin: 0px auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 72px);">
       <div style="flex: 1 1 420px; min-width: min(100%, 420px);">
@@ -149,29 +206,6 @@
     </div>
   </section>
 
-  <section data-dc-tpl="101" id="donate" style="position: relative;">
-    <img data-dc-tpl="102" src="/wp-content/themes/igi/assets/images/nangarhar-rose-harvest.jpg" alt="Young men harvesting roses at golden hour in a field in Nangarhar" style="width: 100%; height: clamp(380px, 56vh, 580px); object-fit: cover; display: block;">
-    <div data-dc-tpl="103" style="position: absolute; inset: 0px; background: linear-gradient(90deg, rgba(23, 18, 14, 0.9) 0%, rgba(23, 18, 14, 0.55) 52%, rgba(23, 18, 14, 0.2) 100%);"></div>
-    <div data-dc-tpl="104" style="position: absolute; inset: 0px; display: flex; align-items: center;">
-      <div data-dc-tpl="105" style="max-width: 1280px; margin: 0px auto; width: 100%; padding: 0px clamp(20px, 5vw, 56px);">
-        <div data-dc-tpl="106" style="max-width: 32em;">
-          <h2 data-dc-tpl="107" style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(30px, 4.2vw, 52px); line-height: 1.05; color: rgb(251, 247, 240);">Fund a pilot.<br data-dc-tpl="108">Any amount builds it.</h2>
-          <p data-dc-tpl="109" style="font-size: clamp(16px, 1.5vw, 18.5px); line-height: 1.55; color: rgb(228, 216, 198); max-width: 32em; margin-top: 18px;">Give once or monthly, to the work as a whole or a single pilot. Every gift builds local economies designed to last.</p>
-          <div data-dc-tpl="110" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;">
-            <span data-dc-tpl="111" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">Clean water at home</span>
-            <span data-dc-tpl="112" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">Off-grid newborn care</span>
-            <span data-dc-tpl="113" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">A woman's first income</span>
-          </div>
-          <div data-dc-tpl="114" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 30px;">
-            <a <?php echo igi_give_attr('general'); ?> data-dc-tpl="115" href="/donate/" class="igi-give-trigger scp0" style="font-size: 15px; font-weight: 700; color: rgb(36, 28, 23); background: rgb(250, 248, 244); padding: 16px 34px; border-radius: 999px; text-decoration: none;">Donate now</a>
-            
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  
   <!-- PARTNERS -->
   <style>
     .igi-partners{background:rgb(250,248,244);padding:clamp(52px,6vw,88px) 0;overflow:hidden;}
@@ -211,6 +245,29 @@
     </div>
   </section>
 
+  <section data-dc-tpl="101" id="donate" style="position: relative;">
+    <img data-dc-tpl="102" src="/wp-content/themes/igi/assets/images/nangarhar-rose-harvest.jpg" alt="Young men harvesting roses at golden hour in a field in Nangarhar" style="width: 100%; height: clamp(380px, 56vh, 580px); object-fit: cover; display: block;">
+    <div data-dc-tpl="103" style="position: absolute; inset: 0px; background: linear-gradient(90deg, rgba(23, 18, 14, 0.9) 0%, rgba(23, 18, 14, 0.55) 52%, rgba(23, 18, 14, 0.2) 100%);"></div>
+    <div data-dc-tpl="104" style="position: absolute; inset: 0px; display: flex; align-items: center;">
+      <div data-dc-tpl="105" style="max-width: 1280px; margin: 0px auto; width: 100%; padding: 0px clamp(20px, 5vw, 56px);">
+        <div data-dc-tpl="106" style="max-width: 32em;">
+          <h2 data-dc-tpl="107" style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(30px, 4.2vw, 52px); line-height: 1.05; color: rgb(251, 247, 240);">Fund a pilot.<br data-dc-tpl="108">Any amount builds it.</h2>
+          <p data-dc-tpl="109" style="font-size: clamp(16px, 1.5vw, 18.5px); line-height: 1.55; color: rgb(228, 216, 198); max-width: 32em; margin-top: 18px;">Give once or monthly, to the work as a whole or a single pilot. Every gift builds local economies designed to last.</p>
+          <div data-dc-tpl="110" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;">
+            <span data-dc-tpl="111" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">Clean water at home</span>
+            <span data-dc-tpl="112" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">Off-grid newborn care</span>
+            <span data-dc-tpl="113" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; color: rgb(237, 230, 218); background: rgba(250, 248, 244, 0.08); border: 1px solid rgba(237, 230, 218, 0.3); padding: 7px 13px; border-radius: 999px;">A woman's first income</span>
+          </div>
+          <div data-dc-tpl="114" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 30px;">
+            <a <?php echo igi_give_attr('general'); ?> data-dc-tpl="115" href="/donate/" class="igi-give-trigger scp0" style="font-size: 15px; font-weight: 700; color: rgb(36, 28, 23); background: rgb(250, 248, 244); padding: 16px 34px; border-radius: 999px; text-decoration: none;">Donate now</a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
   <section data-dc-tpl="117" style="background: rgb(228, 216, 198); padding: clamp(56px, 7vw, 96px) clamp(20px, 5vw, 56px);">
     <div data-dc-tpl="118" style="max-width: 1280px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: clamp(28px, 5vw, 72px); align-items: flex-start;">
       <div data-dc-tpl="119" style="flex: 1 1 380px; min-width: min(100%, 380px);">
