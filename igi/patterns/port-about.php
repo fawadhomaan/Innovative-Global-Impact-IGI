@@ -14,7 +14,7 @@
 
   
   <section data-dc-tpl="15" id="main" data-screen-label="About" style="position: relative; min-height: clamp(440px, 64vh, 600px); display: flex; align-items: flex-end; background: rgb(23, 18, 14);">
-    <img data-dc-tpl="16" src="/wp-content/themes/igi/assets/images/ghor-water-road-context.jpg" alt="Wide road and mud-brick walls in Ghor with mountains beyond" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
+    <img data-dc-tpl="16" src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-boy-tap.jpg" alt="A smiling boy fills his water container at a new IGI tap in Ghor" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center 38%;">
     <div data-dc-tpl="17" style="position: absolute; inset: 0px; background: linear-gradient(rgba(23, 18, 14, 0.66) 0%, rgba(23, 18, 14, 0.2) 36%, rgba(23, 18, 14, 0.55) 68%, rgba(23, 18, 14, 0.93) 100%);"></div>
     <div data-dc-tpl="18" style="position: relative; width: 100%; max-width: 1280px; margin: 0px auto; padding: 0px clamp(20px, 5vw, 56px) clamp(44px, 6vw, 76px);">
       <div data-dc-tpl="19" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; color: rgb(237, 230, 218); margin-bottom: 20px;">About · Our mission</div>
