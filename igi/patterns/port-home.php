@@ -46,7 +46,7 @@
             <span style="position: absolute; top: 12px; left: 12px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(251, 247, 240); background: rgba(31, 92, 60, 0.92); padding: 6px 11px; border-radius: 999px;">✓ Delivered</span>
           </div>
           <div style="display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2vw, 28px);">
-            <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Water · Dara Shaykha, Ghor</div>
+            <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Water · Jary Mirza Sharif, Muslim Abad, Ghor</div>
             <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">Clean water, delivered</h3>
             <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">The solar-powered network is complete and handed over. Water now runs from taps beside people's homes — 90+ families no longer climb a steep, icy path to carry it.</p>
             <div style="flex: 1;"></div>
@@ -115,9 +115,9 @@
   <section class="igi-film" aria-label="Handover day">
     <div class="igi-film__wrap">
       <div class="igi-film__head">
-        <div class="igi-film__eyebrow">Handover day &middot; Dara Shaykha, Ghor</div>
+        <div class="igi-film__eyebrow">Handover day &middot; Jary Mirza Sharif, Muslim Abad, Ghor</div>
         <h2 class="igi-film__title">The day the water arrived.</h2>
-        <p class="igi-film__lead">The solar-powered network in Dara Shaykha is built, handed over, and running &mdash; owned and run by the community. Watch the day the taps were turned on.</p>
+        <p class="igi-film__lead">The solar-powered network in Jary Mirza Sharif, Muslim Abad village is built, handed over, and running &mdash; owned and run by the community. Watch the day the taps were turned on.</p>
       </div>
 
       <div class="igi-film__feature">
@@ -234,7 +234,7 @@
       <p class="igi-moments__sub">The water pilot, complete and handed over &mdash; taps beside people&rsquo;s homes, owned and run by the village.</p>
       <div class="igi-moments__grid" data-igi-mlb>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" alt="A young woman fills water containers at a new IGI tap in Ghor" loading="lazy"><span class="igi-moment__cap">A new tap, close to home</span></a>
-        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" alt="The hillside village of Dara Shaykha in Ghor" loading="lazy"><span class="igi-moment__cap">Dara Shaykha, Ghor</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" alt="The hillside village of Jary Mirza Sharif, Muslim Abad in Ghor" loading="lazy"><span class="igi-moment__cap">Jary Mirza Sharif, Muslim Abad, Ghor</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" alt="A girl fills jerrycans at a completed IGI tap stand" loading="lazy"><span class="igi-moment__cap">No more hours on the path</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" alt="A man beside a finished water point as clean water runs" loading="lazy"><span class="igi-moment__cap">Running, year-round</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" alt="Clean water flows from a newly installed tap" loading="lazy"><span class="igi-moment__cap">Clean water, on tap</span></a>
