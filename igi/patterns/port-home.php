@@ -196,6 +196,71 @@
   </section>
 
   
+  <!-- MOMENTS FROM THE FIELD -->
+  <style>
+    .igi-moments{background:rgb(250,248,244);padding:clamp(56px,7vw,100px) clamp(20px,5vw,56px);}
+    .igi-moments__wrap{max-width:1280px;margin:0 auto;}
+    .igi-moments__eyebrow{font-family:'Spline Sans Mono',monospace;font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgb(99,90,80);margin-bottom:14px;}
+    .igi-moments__title{font-family:Newsreader,serif;font-weight:400;font-size:clamp(28px,3.8vw,48px);line-height:1.06;letter-spacing:-.01em;color:rgb(36,28,23);margin:0;max-width:16em;}
+    .igi-moments__sub{font-size:clamp(15px,1.4vw,17px);line-height:1.6;color:rgb(106,95,83);margin:16px 0 0;max-width:42em;}
+    .igi-moments__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,1.2vw,16px);margin-top:clamp(32px,4vw,52px);}
+    @media(min-width:760px){.igi-moments__grid{grid-template-columns:repeat(3,1fr);}}
+    .igi-moment{position:relative;display:block;overflow:hidden;border-radius:12px;aspect-ratio:4/3;cursor:pointer;border:1px solid rgb(228,216,198);text-decoration:none;}
+    .igi-moment img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
+    .igi-moment:hover img{transform:scale(1.06);}
+    .igi-moment__cap{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 13px;background:linear-gradient(transparent,rgba(23,18,14,.74));color:rgb(251,247,240);font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.04em;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;}
+    .igi-moment:hover .igi-moment__cap,.igi-moment:focus .igi-moment__cap{opacity:1;transform:none;}
+    .igi-mlb{position:fixed;inset:0;z-index:99999;background:rgba(12,9,6,.94);display:none;align-items:center;justify-content:center;}
+    .igi-mlb.is-open{display:flex;}
+    .igi-mlb img{max-width:min(1120px,92vw);max-height:86vh;object-fit:contain;border-radius:6px;box-shadow:0 10px 44px rgba(0,0,0,.55);}
+    .igi-mlb__btn{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:none;cursor:pointer;width:48px;height:48px;border-radius:999px;font-size:24px;display:flex;align-items:center;justify-content:center;transition:background .15s;}
+    .igi-mlb__btn:hover{background:rgba(255,255,255,.24);}
+    .igi-mlb__close{top:20px;right:20px;} .igi-mlb__prev{left:16px;top:50%;transform:translateY(-50%);} .igi-mlb__next{right:16px;top:50%;transform:translateY(-50%);}
+    @media(max-width:600px){.igi-mlb__prev{left:6px}.igi-mlb__next{right:6px}.igi-mlb__btn{width:42px;height:42px}}
+  </style>
+  <section class="igi-moments" aria-label="Moments from the field">
+    <div class="igi-moments__wrap">
+      <div class="igi-moments__eyebrow">Moments from the field</div>
+      <h2 class="igi-moments__title">Clean water, in the community&rsquo;s hands.</h2>
+      <p class="igi-moments__sub">The water pilot, complete and handed over &mdash; taps beside people&rsquo;s homes, owned and run by the village.</p>
+      <div class="igi-moments__grid" data-igi-mlb>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" alt="A young woman fills water containers at a new IGI tap in Ghor" loading="lazy"><span class="igi-moment__cap">A new tap, close to home</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" alt="The hillside village of Tappa-e-Shahida in Ghor" loading="lazy"><span class="igi-moment__cap">Tappa-e-Shahida, Ghor</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" alt="A girl fills jerrycans at a completed IGI tap stand" loading="lazy"><span class="igi-moment__cap">No more hours on the path</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" alt="A man beside a finished water point as clean water runs" loading="lazy"><span class="igi-moment__cap">Running, year-round</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" alt="Clean water flows from a newly installed tap" loading="lazy"><span class="igi-moment__cap">Clean water, on tap</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-standpost-hillside.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-standpost-hillside.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-standpost-hillside.jpg" alt="A completed IGI water tap stand on a hillside in Ghor" loading="lazy"><span class="igi-moment__cap">The village's own water point</span></a>
+      </div>
+    </div>
+  </section>
+  <div class="igi-mlb" id="igi-mlb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="igi-mlb__btn igi-mlb__close" type="button" aria-label="Close">&times;</button>
+    <button class="igi-mlb__btn igi-mlb__prev" type="button" aria-label="Previous">&#8249;</button>
+    <img src="" alt="">
+    <button class="igi-mlb__btn igi-mlb__next" type="button" aria-label="Next">&#8250;</button>
+  </div>
+  <script>
+  (function(){
+    var lb=document.getElementById('igi-mlb'); if(!lb) return;
+    var img=lb.querySelector('img'), list=[], idx=0;
+    function show(){var it=list[idx]; if(it){img.src=it.full; img.alt=it.alt||'';}}
+    function open(items,s){list=items; idx=s||0; lb.hidden=false; lb.classList.add('is-open'); document.documentElement.style.overflow='hidden'; show();}
+    function close(){lb.classList.remove('is-open'); lb.hidden=true; document.documentElement.style.overflow=''; img.src='';}
+    function go(d){if(list.length){idx=(idx+d+list.length)%list.length; show();}}
+    document.addEventListener('click',function(e){
+      var a=e.target.closest && e.target.closest('.igi-mlb-i');
+      if(a){var g=a.closest('[data-igi-mlb]'); if(!g)return; e.preventDefault();
+        var an=[].slice.call(g.querySelectorAll('.igi-mlb-i'));
+        open(an.map(function(x){var im=x.querySelector('img'); return {full:x.getAttribute('data-full')||x.getAttribute('href'), alt:im?im.alt:''};}), an.indexOf(a)); return;}
+      if(lb.hidden) return;
+      if((e.target.closest&&e.target.closest('.igi-mlb__close'))||e.target===lb){close();return;}
+      if(e.target.closest&&e.target.closest('.igi-mlb__next')){go(1);return;}
+      if(e.target.closest&&e.target.closest('.igi-mlb__prev')){go(-1);return;}
+    });
+    document.addEventListener('keydown',function(e){if(lb.hidden)return; if(e.key==='Escape')close(); else if(e.key==='ArrowRight')go(1); else if(e.key==='ArrowLeft')go(-1);});
+  })();
+  </script>
+
 <!-- Impact stats band -->
   <section style="background: rgb(23, 18, 14); padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 56px);">
     <div style="max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: clamp(24px, 3vw, 44px);">
