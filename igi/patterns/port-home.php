@@ -46,7 +46,7 @@
             <span style="position: absolute; top: 12px; left: 12px; font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(251, 247, 240); background: rgba(31, 92, 60, 0.92); padding: 6px 11px; border-radius: 999px;">✓ Delivered</span>
           </div>
           <div style="display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2vw, 28px);">
-            <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Water · Tappa-e-Shahida, Ghor</div>
+            <div style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 12px;">Water · Dara Shaykha, Ghor</div>
             <h3 style="font-family: Newsreader, serif; font-weight: 400; font-size: 25px; line-height: 1.1; color: rgb(36, 28, 23); margin-bottom: 10px;">Clean water, delivered</h3>
             <p style="font-size: 15px; line-height: 1.55; color: rgb(106, 95, 83);">The solar-powered network is complete and handed over. Water now runs from taps beside people's homes — 90+ families no longer climb a steep, icy path to carry it.</p>
             <div style="flex: 1;"></div>
@@ -102,36 +102,22 @@
     .igi-film__pp{font-size:15.5px;line-height:1.65;color:rgb(190,178,160);margin:14px 0 0;}
     .igi-film__chips{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:9px;}
     .igi-film__chips li{font-family:'Spline Sans Mono',monospace;font-size:11.5px;letter-spacing:.03em;color:rgb(235,225,209);background:rgba(201,188,168,.1);border:1px solid rgba(201,188,168,.2);border-radius:999px;padding:7px 13px;}
-    .igi-film__moments{display:grid;grid-template-columns:1fr;gap:clamp(14px,1.8vw,22px);margin-top:clamp(30px,4vw,52px);}
-    @media(min-width:680px){.igi-film__moments{grid-template-columns:repeat(3,1fr);}}
-    .igi-film__mhead{grid-column:1/-1;font-family:'Spline Sans Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgb(179,167,148);margin:0 0 2px;}
-    .igi-film__fig{margin:0;}
-    .igi-film__shot{display:block;position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(201,188,168,.18);}
-    .igi-film__shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;}
-    .igi-film__fig:hover .igi-film__shot img{transform:scale(1.03);}
-    .igi-film__cap{display:block;margin-top:12px;}
-    .igi-film__ck{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgb(179,167,148);}
-    .igi-film__ct{display:block;font-family:Newsreader,serif;font-size:clamp(17px,1.7vw,20px);line-height:1.22;color:rgb(251,247,240);margin-top:5px;}
     .igi-vid{display:block;width:100%;text-align:left;background:transparent;border:none;padding:0;cursor:pointer;color:inherit;}
     .igi-vid__frame{display:block;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;border:1px solid rgba(201,188,168,.2);}
-    .igi-film__moments .igi-vid__frame{aspect-ratio:4/3;border-radius:14px;}
     .igi-vid__frame img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9;transition:opacity .25s,transform .4s;}
     .igi-vid:hover .igi-vid__frame img{opacity:1;transform:scale(1.03);}
     .igi-vid__play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
     .igi-vid__play i{width:72px;height:72px;border-radius:999px;background:rgba(250,248,244,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.4);transition:transform .2s,background .2s;}
     .igi-vid:hover .igi-vid__play i{transform:scale(1.08);background:#fff;}
     .igi-vid__badge{position:absolute;left:14px;top:14px;font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgb(251,247,240);background:rgba(20,15,11,.58);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;}
-    .igi-vid__cap{display:block;margin-top:14px;}
-    .igi-vid__k{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgb(179,167,148);}
-    .igi-vid__t{display:block;font-family:Newsreader,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.2;color:rgb(251,247,240);margin-top:5px;}
     .igi-vid iframe{width:100%;height:100%;border:0;display:block;}
   </style>
   <section class="igi-film" aria-label="Handover day">
     <div class="igi-film__wrap">
       <div class="igi-film__head">
-        <div class="igi-film__eyebrow">Handover day &middot; Tappa-e-Shahida, Ghor</div>
+        <div class="igi-film__eyebrow">Handover day &middot; Dara Shaykha, Ghor</div>
         <h2 class="igi-film__title">The day the water arrived.</h2>
-        <p class="igi-film__lead">The solar-powered network is built, handed over, and running. Watch the day it opened &mdash; then see what a tap at home means for one family in Feroz Koh.</p>
+        <p class="igi-film__lead">The solar-powered network in Dara Shaykha is built, handed over, and running &mdash; owned and run by the community. Watch the day the taps were turned on.</p>
       </div>
 
       <div class="igi-film__feature">
@@ -144,22 +130,6 @@
           <p class="igi-film__pp">Elders, parents and children came together the day the standpost opened. The system now belongs to the community &mdash; built to run, and be maintained, on its own.</p>
           <ul class="igi-film__chips"><li>2 pilots delivered</li><li>90+ families served</li><li>Owned by the village</li></ul>
         </aside>
-      </div>
-
-      <div class="igi-film__moments">
-        <div class="igi-film__mhead">Moments from the day</div>
-        <figure class="igi-film__fig">
-          <span class="igi-film__shot"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-handover-community.jpg" alt="Community elders and children gathered around the new water standpost on handover day" loading="lazy"></span>
-          <span class="igi-film__cap"><span class="igi-film__ck">The gathering</span><span class="igi-film__ct">The whole village turned out.</span></span>
-        </figure>
-        <div class="igi-vid" role="button" tabindex="0" data-vimeo="1253504178" aria-label="Play video: her own tap">
-          <span class="igi-vid__frame"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/video-poster-her-own-tap.jpg" alt="A family receives their own water tap in Feroz Koh, Ghor" loading="lazy"><span class="igi-vid__play"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(36,28,23)" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></i></span></span>
-          <span class="igi-vid__cap"><span class="igi-vid__k">A family&rsquo;s story</span><span class="igi-vid__t">Her own tap &mdash; Feroz Koh</span></span>
-        </div>
-        <figure class="igi-film__fig">
-          <span class="igi-film__shot"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-family-home-tap.jpg" alt="A father and his two sons at their new clean-water tap beside their home" loading="lazy"></span>
-          <span class="igi-film__cap"><span class="igi-film__ck">At home</span><span class="igi-film__ct">A tap of their own.</span></span>
-        </figure>
       </div>
     </div>
   </section>
@@ -264,7 +234,7 @@
       <p class="igi-moments__sub">The water pilot, complete and handed over &mdash; taps beside people&rsquo;s homes, owned and run by the village.</p>
       <div class="igi-moments__grid" data-igi-mlb>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-woman-jerrycans.jpg" alt="A young woman fills water containers at a new IGI tap in Ghor" loading="lazy"><span class="igi-moment__cap">A new tap, close to home</span></a>
-        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" alt="The hillside village of Tappa-e-Shahida in Ghor" loading="lazy"><span class="igi-moment__cap">Tappa-e-Shahida, Ghor</span></a>
+        <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-ghor-village-vista.jpg" alt="The hillside village of Dara Shaykha in Ghor" loading="lazy"><span class="igi-moment__cap">Dara Shaykha, Ghor</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-girl-jerrycans.jpg" alt="A girl fills jerrycans at a completed IGI tap stand" loading="lazy"><span class="igi-moment__cap">No more hours on the path</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-man-tap.jpg" alt="A man beside a finished water point as clean water runs" loading="lazy"><span class="igi-moment__cap">Running, year-round</span></a>
         <a class="igi-moment igi-mlb-i" href="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" data-full="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/igi-water-flowing-closeup.jpg" alt="Clean water flows from a newly installed tap" loading="lazy"><span class="igi-moment__cap">Clean water, on tap</span></a>
