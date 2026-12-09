@@ -38,6 +38,8 @@
         <?php endif; ?>
         <form data-dc-tpl="26" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" style="display: flex; flex-direction: column; gap: 16px;">
           <input type="hidden" name="action" value="igi_contact">
+          <input type="hidden" name="igi_jt" value="">
+          <input type="hidden" name="igi_dt" value="">
           <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;"><label>Leave this field empty<input type="text" name="igi_hp" tabindex="-1" autocomplete="off"></label></div>
           <div data-dc-tpl="27" style="display: flex; flex-wrap: wrap; gap: 16px;">
             <label data-dc-tpl="28" style="flex: 1 1 200px; min-width: 0px; display: flex; flex-direction: column; gap: 7px;"><span data-dc-tpl="29" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(106, 95, 83);">Name</span><input data-dc-tpl="30" type="text" name="igi_name" required class="scp8" style="font-family: &quot;Hanken Grotesk&quot;; font-size: 16px; color: rgb(36, 28, 23); background: rgb(255, 255, 255); border: 1px solid rgb(201, 188, 168); border-radius: 4px; padding: 13px 14px;"></label>
@@ -49,9 +51,23 @@
             
           </div>
         </form>
+        <script>
+        (function(){
+          var a=document.querySelector('input[name="action"][value="igi_contact"]');
+          var form=a&&a.form;if(!form){return;}
+          var jt=form.querySelector('input[name="igi_jt"]');
+          var dt=form.querySelector('input[name="igi_dt"]');
+          var t0=Date.now();
+          if(jt){jt.value=Math.floor(t0/1000);}
+          form.addEventListener('submit',function(){
+            if(dt){dt.value=Math.round((Date.now()-t0)/1000);}
+            if(jt){jt.value=Math.floor(Date.now()/1000);}
+          });
+        })();
+        </script>
       </div>
 
-      
+
       <div data-dc-tpl="41" data-rev="" style="flex: 1 1 300px; min-width: min(100%, 300px);">
         <div data-dc-tpl="42" style="background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 6px; padding: clamp(26px, 3vw, 40px);">
           <div data-dc-tpl="43" style="font-family: &quot;Spline Sans Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(99, 90, 80); margin-bottom: 22px;">Other ways to reach us</div>

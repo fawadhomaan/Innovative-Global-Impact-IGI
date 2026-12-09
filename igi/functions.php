@@ -594,8 +594,10 @@ add_action( 'wp_head', 'igi_meta_pixel', 5 );
  *
  * No nonce is enforced: the contact page is served from full-page cache, so a
  * baked-in nonce would go stale and reject real submissions. Spam is handled by
- * the honeypot plus required-field validation, which is appropriate for a
- * public contact form (CSRF risk here is negligible).
+ * cache-safe layers instead: a honeypot, a JavaScript token + time-on-page gate
+ * (igi_jt / igi_dt, set client-side so caching can't stale them), a per-IP
+ * throttle, and a link-spam content filter. All bot checks fail silently so
+ * spammers get no feedback. CSRF risk on a public contact form is negligible.
  */
 function igi_handle_contact() {
 	$redirect = home_url( '/contact/' );
@@ -606,12 +608,43 @@ function igi_handle_contact() {
 		exit;
 	}
 
+	// JS + timing gate. The contact page fills igi_jt (page-load epoch, seconds) and
+	// igi_dt (seconds spent on the page) via JavaScript. Bots that POST the raw form
+	// leave them empty, and scripted submits arrive almost instantly. Fail silently so
+	// spammers get no signal to tune against.
+	$igi_jt  = isset( $_POST['igi_jt'] ) ? (int) $_POST['igi_jt'] : 0;
+	$igi_dt  = isset( $_POST['igi_dt'] ) ? (int) $_POST['igi_dt'] : -1;
+	$js_ok   = ( $igi_jt > 0 && abs( time() - $igi_jt ) < DAY_IN_SECONDS );
+	$time_ok = ( $igi_dt >= 3 && $igi_dt <= HOUR_IN_SECONDS );
+	if ( ! $js_ok || ! $time_ok ) {
+		wp_safe_redirect( add_query_arg( 'contact', 'sent', $redirect ) );
+		exit;
+	}
+
+	// Per-IP throttle: at most one submission every 30 seconds.
+	$igi_ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
+	if ( $igi_ip ) {
+		$igi_rl = 'igi_cf_' . md5( $igi_ip );
+		if ( get_transient( $igi_rl ) ) {
+			wp_safe_redirect( add_query_arg( 'contact', 'sent', $redirect ) );
+			exit;
+		}
+		set_transient( $igi_rl, 1, 30 );
+	}
+
 	$name    = isset( $_POST['igi_name'] ) ? sanitize_text_field( wp_unslash( $_POST['igi_name'] ) ) : '';
 	$email   = isset( $_POST['igi_email'] ) ? sanitize_email( wp_unslash( $_POST['igi_email'] ) ) : '';
 	$message = isset( $_POST['igi_message'] ) ? sanitize_textarea_field( wp_unslash( $_POST['igi_message'] ) ) : '';
 
 	if ( '' === $name || '' === $message || ! is_email( $email ) ) {
 		wp_safe_redirect( add_query_arg( 'contact', 'error', $redirect ) );
+		exit;
+	}
+
+	// Link-spam heuristic: drop messages with 2+ URLs or anchor/BBCode link markup.
+	$igi_scan = $name . ' ' . $message;
+	if ( preg_match_all( '#https?://#i', $igi_scan ) >= 2 || preg_match( '#\[url|<a\s|\]\(https?://#i', $igi_scan ) ) {
+		wp_safe_redirect( add_query_arg( 'contact', 'sent', $redirect ) );
 		exit;
 	}
 
