@@ -42,6 +42,21 @@
       </a>
 
 
+      <!-- Article: What 20 Years of Aid in Afghanistan Taught Us (post 877) -->
+      <a href="/what-20-years-of-aid-in-afghanistan-taught-us/" class="scpb" style="text-decoration: none; color: inherit; display: flex; flex-wrap: wrap; gap: clamp(24px, 4vw, 52px); align-items: center; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 6px; overflow: hidden;">
+        <div style="flex: 1 1 380px; min-width: min(100%, 380px); padding: clamp(24px, 3vw, 48px) 0px clamp(28px, 3vw, 48px) clamp(24px, 3vw, 48px); order: 1;">
+          <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 16px;"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80);">Analysis</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; color: rgb(140, 125, 106);">Nov 2026 · 8 min read</span></div>
+          <h2 style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.01em; color: rgb(36, 28, 23);">What 20 Years of Aid in Afghanistan Taught Us</h2>
+          <p style="font-size: 16px; line-height: 1.6; color: rgb(74, 64, 54); margin-top: 16px; max-width: 38em;">Five lessons from the U.S. reconstruction record — and what they mean for the businesses IGI backs.</p>
+          <span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-family: 'Spline Sans Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: rgb(36, 28, 23); border-bottom: 1.5px solid rgb(36, 28, 23); padding-bottom: 3px;">Read the analysis →</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: min(100%, 420px); align-self: stretch; min-height: 300px; position: relative; order: 2;">
+          <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/11/aid-lessons-hero-contract.jpg" alt="Two people at a desk signing a document, one holding a pen over the paperwork" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
+          <div style="position: absolute; top: 0px; left: 0px; height: 5px; width: 100%; background: rgb(36, 28, 23);"></div>
+        </div>
+      </a>
+
+
       <a data-dc-tpl="23" data-rev="" href="/ghor-smart-water-pipeline/" class="scpf" style="text-decoration: none; color: inherit; display: flex; flex-wrap: wrap; gap: clamp(24px, 4vw, 52px); align-items: center; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 6px; overflow: hidden;">
         <div data-dc-tpl="24" style="flex: 1 1 420px; min-width: min(100%, 420px); align-self: stretch; min-height: 300px; position: relative;">
           <img data-dc-tpl="25" src="/wp-content/themes/igi/assets/images/ghor-water-families-waiting.jpg" alt="Children waiting beside dozens of colorful water jerrycans in Ghor" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
