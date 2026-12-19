@@ -77,6 +77,9 @@ $igi_year = wp_date( 'Y' );
 		<p class="igi-eyebrow igi-eyebrow--mute"><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:paragraph {"className":"igi-eyebrow igi-eyebrow--mute"} -->
+		<p class="igi-eyebrow igi-eyebrow--mute"><a href="#cookie-settings" data-igi-cc-open>Cookie settings</a></p>
+		<!-- /wp:paragraph -->
+		<!-- wp:paragraph {"className":"igi-eyebrow igi-eyebrow--mute"} -->
 		<p class="igi-eyebrow igi-eyebrow--mute"><a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">Terms &amp; Conditions</a></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:paragraph {"className":"igi-eyebrow igi-eyebrow--mute"} -->

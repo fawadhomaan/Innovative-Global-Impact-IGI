@@ -669,57 +669,127 @@ add_action( 'admin_post_nopriv_igi_contact', 'igi_handle_contact' );
 add_action( 'admin_post_igi_contact', 'igi_handle_contact' );
 
 /**
- * Cookie consent notice.
+ * Cookie consent card.
  *
- * A lightweight, first-party cookie banner shown site-wide to every visitor on
- * their first visit. The choice is remembered in localStorage and a cookie
- * (igi_cookie_consent = accepted|declined) for ~180 days, so it does not reshow.
- * Output in wp_footer; show/hide is decided client-side, so it is cache-safe
- * (WP Fastest Cache can serve the page and the banner still behaves per visitor).
+ * A first-party, cache-safe cookie banner shown site-wide on first visit, with
+ * an expandable Preferences panel (Essential always on; Analytics and Marketing
+ * opt-in toggles). The granular choice is stored as JSON in localStorage and a
+ * cookie (igi_cookie_consent) for ~180 days and is not reshown. A custom event
+ * "igi:consent" fires on save so tracking can be gated later. Any element with
+ * [data-igi-cc-open] or a link to #cookie-settings reopens the card.
  */
 function igi_cookie_consent_banner() {
 	?>
 <style>
-#igi-cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:460px;background:#faf8f4;color:#2a231d;border:1px solid #e4d8c6;border-radius:14px;box-shadow:0 12px 44px rgba(23,18,14,.22);padding:20px 22px;font-family:"Hanken Grotesk",system-ui,sans-serif;}
-@media(min-width:520px){#igi-cc{left:24px;right:auto;bottom:24px;}}
-#igi-cc h4{font-family:Newsreader,serif;font-weight:500;font-size:19px;line-height:1.2;margin:0 0 8px;color:#241c17;}
-#igi-cc p{font-size:14px;line-height:1.55;margin:0 0 16px;color:#4a4238;}
-#igi-cc .igi-cc__row{display:flex;gap:10px;flex-wrap:wrap;}
-#igi-cc button{font-family:"Spline Sans Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.03em;border-radius:999px;padding:11px 22px;cursor:pointer;border:1px solid #241c17;line-height:1;}
-#igi-cc .igi-cc__accept{background:#241c17;color:#faf8f4;}
-#igi-cc .igi-cc__decline{background:transparent;color:#241c17;}
-#igi-cc .igi-cc__accept:hover{background:#000;}
-#igi-cc .igi-cc__decline:hover{background:#efe8dc;}
+#igi-cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:440px;background:#fbf9f5;color:#2a231d;border:1px solid #e4d8c6;border-radius:18px;box-shadow:0 18px 50px -12px rgba(23,18,14,.35),0 4px 14px rgba(23,18,14,.12);font-family:"Hanken Grotesk",system-ui,sans-serif;overflow:hidden;}
+@media(min-width:540px){#igi-cc{left:24px;right:auto;bottom:24px;}}
+#igi-cc[hidden]{display:none;}
+#igi-cc.igi-cc--in{animation:igiccIn .36s cubic-bezier(.22,1,.36,1);}
+@keyframes igiccIn{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+@media(prefers-reduced-motion:reduce){#igi-cc.igi-cc--in{animation:none;}}
+#igi-cc .igi-cc__body{padding:22px 22px 20px;}
+#igi-cc .igi-cc__head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+#igi-cc .igi-cc__ic{flex:0 0 auto;width:40px;height:40px;border-radius:12px;background:#f0e7d8;color:#241c17;display:flex;align-items:center;justify-content:center;}
+#igi-cc .igi-cc__ic svg{width:22px;height:22px;}
+#igi-cc h4{font-family:Newsreader,serif;font-weight:500;font-size:20px;line-height:1.15;margin:0;color:#241c17;}
+#igi-cc .igi-cc__desc{font-size:13.5px;line-height:1.55;margin:0 0 16px;color:#5a5044;}
+#igi-cc .igi-cc__desc a{color:#241c17;text-decoration:underline;text-underline-offset:2px;}
+#igi-cc .igi-cc__actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;}
+#igi-cc .igi-cc__btn{font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.02em;border-radius:999px;padding:11px 18px;cursor:pointer;border:1px solid #241c17;line-height:1;transition:background .15s,color .15s;}
+#igi-cc .igi-cc__btn--primary{background:#241c17;color:#faf8f4;}
+#igi-cc .igi-cc__btn--primary:hover{background:#000;}
+#igi-cc .igi-cc__btn--ghost{background:transparent;color:#241c17;}
+#igi-cc .igi-cc__btn--ghost:hover{background:#efe7d9;}
+#igi-cc .igi-cc__btn--link{border-color:transparent;background:transparent;color:#5a5044;padding:11px 10px;display:inline-flex;align-items:center;gap:6px;margin-left:auto;}
+#igi-cc .igi-cc__btn--link:hover{color:#241c17;}
+#igi-cc .igi-cc__btn--link svg{width:15px;height:15px;}
+#igi-cc .igi-cc__prefs{display:none;border-top:1px solid #ece3d3;margin-top:18px;}
+#igi-cc.is-open .igi-cc__prefs{display:block;}
+#igi-cc .igi-cc__opt{display:flex;align-items:flex-start;gap:12px;padding:15px 0;border-bottom:1px solid #f1e9db;}
+#igi-cc .igi-cc__opt:last-of-type{border-bottom:none;}
+#igi-cc .igi-cc__opt-txt{flex:1 1 auto;}
+#igi-cc .igi-cc__opt-name{font-size:13.5px;font-weight:700;color:#241c17;margin:0 0 2px;}
+#igi-cc .igi-cc__opt-sub{font-size:12px;line-height:1.45;color:#6b5f52;margin:0;}
+#igi-cc .igi-sw{flex:0 0 auto;position:relative;display:inline-block;width:42px;height:24px;margin-top:1px;}
+#igi-cc .igi-sw input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;}
+#igi-cc .igi-sw__tr{position:absolute;inset:0;background:#d8cab3;border-radius:999px;transition:background .2s;}
+#igi-cc .igi-sw__tr:before{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s;}
+#igi-cc .igi-sw input:checked + .igi-sw__tr{background:#1f5c3c;}
+#igi-cc .igi-sw input:checked + .igi-sw__tr:before{transform:translateX(18px);}
+#igi-cc .igi-sw input:disabled + .igi-sw__tr{background:#c7b99f;}
+#igi-cc .igi-sw input:focus-visible + .igi-sw__tr{outline:2px solid #241c17;outline-offset:2px;}
+#igi-cc .igi-cc__save{margin-top:16px;}
 </style>
-<div id="igi-cc" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
-	<h4>We value your privacy</h4>
-	<p>We use cookies to improve your experience and understand how our site is used. You can accept or decline non-essential cookies. See our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</p>
-	<div class="igi-cc__row">
-		<button type="button" class="igi-cc__accept">Accept</button>
-		<button type="button" class="igi-cc__decline">Decline</button>
+<div id="igi-cc" role="dialog" aria-modal="false" aria-label="Privacy choices" hidden>
+	<div class="igi-cc__body">
+		<div class="igi-cc__head">
+			<span class="igi-cc__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-4-4 4 4 0 0 1-4-4 1 1 0 0 0-1-1z"/><circle cx="9" cy="12.5" r="1" fill="currentColor" stroke="none"/><circle cx="14" cy="15" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"/></svg></span>
+			<h4>Your privacy choices</h4>
+		</div>
+		<p class="igi-cc__desc">We use cookies to run this site, understand how it&rsquo;s used, and measure our campaigns. Choose which cookies we can use. See our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</p>
+		<div class="igi-cc__actions">
+			<button type="button" class="igi-cc__btn igi-cc__btn--primary" data-cc="accept">Accept all</button>
+			<button type="button" class="igi-cc__btn igi-cc__btn--ghost" data-cc="reject">Reject all</button>
+			<button type="button" class="igi-cc__btn igi-cc__btn--link" data-cc="prefs" aria-expanded="false" aria-controls="igi-cc-prefs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/><circle cx="9" cy="8" r="2.6" fill="#fbf9f5"/><circle cx="15" cy="16" r="2.6" fill="#fbf9f5"/></svg>Preferences</button>
+		</div>
+		<div class="igi-cc__prefs" id="igi-cc-prefs">
+			<div class="igi-cc__opt">
+				<div class="igi-cc__opt-txt"><p class="igi-cc__opt-name">Essential</p><p class="igi-cc__opt-sub">Required for the site to work and to remember your choice. Always on.</p></div>
+				<label class="igi-sw"><input type="checkbox" checked disabled aria-label="Essential cookies (always on)"><span class="igi-sw__tr"></span></label>
+			</div>
+			<div class="igi-cc__opt">
+				<div class="igi-cc__opt-txt"><p class="igi-cc__opt-name">Analytics</p><p class="igi-cc__opt-sub">Helps us measure traffic and improve the site.</p></div>
+				<label class="igi-sw"><input type="checkbox" data-cat="analytics" aria-label="Analytics cookies"><span class="igi-sw__tr"></span></label>
+			</div>
+			<div class="igi-cc__opt">
+				<div class="igi-cc__opt-txt"><p class="igi-cc__opt-name">Marketing</p><p class="igi-cc__opt-sub">Measures the reach of our campaigns.</p></div>
+				<label class="igi-sw"><input type="checkbox" data-cat="marketing" aria-label="Marketing cookies"><span class="igi-sw__tr"></span></label>
+			</div>
+			<div class="igi-cc__save">
+				<button type="button" class="igi-cc__btn igi-cc__btn--primary" data-cc="save">Save choices</button>
+			</div>
+		</div>
 	</div>
 </div>
 <script>
 (function(){
-	var KEY='igi_cookie_consent';
+	var KEY='igi_cookie_consent', DAYS=180;
 	function read(){
-		try{var v=localStorage.getItem(KEY);if(v)return v;}catch(e){}
-		var m=document.cookie.match(/(?:^|;\s*)igi_cookie_consent=([^;]+)/);
-		return m?m[1]:null;
+		var raw=null;
+		try{raw=localStorage.getItem(KEY);}catch(e){}
+		if(!raw){var m=document.cookie.match(/(?:^|;\s*)igi_cookie_consent=([^;]+)/);if(m){try{raw=decodeURIComponent(m[1]);}catch(e){raw=m[1];}}}
+		if(!raw)return null;
+		try{return JSON.parse(raw);}catch(e){return null;}
 	}
-	function save(v){
-		try{localStorage.setItem(KEY,v);}catch(e){}
-		try{var d=new Date();d.setTime(d.getTime()+180*86400000);
-			document.cookie=KEY+'='+v+';expires='+d.toUTCString()+';path=/;SameSite=Lax';}catch(e){}
+	function write(obj){
+		var s=JSON.stringify(obj);
+		try{localStorage.setItem(KEY,s);}catch(e){}
+		try{var d=new Date();d.setTime(d.getTime()+DAYS*86400000);
+			document.cookie=KEY+'='+encodeURIComponent(s)+';expires='+d.toUTCString()+';path=/;SameSite=Lax';}catch(e){}
 	}
 	var el=document.getElementById('igi-cc');
 	if(!el)return;
-	if(read()){return;}
-	el.hidden=false;
-	function close(v){save(v);el.hidden=true;
-		try{document.dispatchEvent(new CustomEvent('igi:consent',{detail:v}));}catch(e){}}
-	el.querySelector('.igi-cc__accept').addEventListener('click',function(){close('accepted');});
-	el.querySelector('.igi-cc__decline').addEventListener('click',function(){close('declined');});
+	var prefsBtn=el.querySelector('[data-cc="prefs"]');
+	var ana=el.querySelector('[data-cat="analytics"]');
+	var mkt=el.querySelector('[data-cat="marketing"]');
+	function apply(p){if(ana)ana.checked=!!(p&&p.analytics);if(mkt)mkt.checked=!!(p&&p.marketing);}
+	function openPanel(o){el.classList.toggle('is-open',!!o);if(prefsBtn)prefsBtn.setAttribute('aria-expanded',o?'true':'false');}
+	function show(p){apply(p||{});el.hidden=false;void el.offsetWidth;el.classList.add('igi-cc--in');}
+	function finish(p){p.v=1;p.essential=true;p.ts=Date.now();write(p);el.hidden=true;el.classList.remove('is-open');if(prefsBtn)prefsBtn.setAttribute('aria-expanded','false');
+		try{document.dispatchEvent(new CustomEvent('igi:consent',{detail:p}));}catch(e){}}
+	el.addEventListener('click',function(e){
+		var b=e.target.closest('[data-cc]');if(!b)return;
+		var a=b.getAttribute('data-cc');
+		if(a==='accept')finish({analytics:true,marketing:true});
+		else if(a==='reject')finish({analytics:false,marketing:false});
+		else if(a==='save')finish({analytics:!!(ana&&ana.checked),marketing:!!(mkt&&mkt.checked)});
+		else if(a==='prefs')openPanel(!el.classList.contains('is-open'));
+	});
+	document.addEventListener('click',function(e){
+		var t=e.target.closest('[data-igi-cc-open],a[href="#cookie-settings"]');
+		if(!t)return;e.preventDefault();show(read()||{});openPanel(true);
+	});
+	if(!read())show(null);
 })();
 </script>
 	<?php
