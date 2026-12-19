@@ -27,6 +27,21 @@
     <div data-dc-tpl="22" style="max-width: 1280px; margin: 0px auto; display: flex; flex-direction: column; gap: clamp(24px, 3vw, 40px);">
 
       
+      <!-- Success story: Arezo (post 921) -->
+      <a href="/a-girl-who-no-longer-walks-long-distances-to-collect-water/" class="scpb" style="text-decoration: none; color: inherit; display: flex; flex-wrap: wrap; gap: clamp(24px, 4vw, 52px); align-items: center; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 6px; overflow: hidden;">
+        <div style="flex: 1 1 380px; min-width: min(100%, 380px); padding: clamp(24px, 3vw, 48px) 0px clamp(28px, 3vw, 48px) clamp(24px, 3vw, 48px); order: 1;">
+          <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 16px;"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(99, 90, 80);">Success story</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; color: rgb(140, 125, 106);">Dec 2026 · 2 min read</span></div>
+          <h2 style="font-family: Newsreader, serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.01em; color: rgb(36, 28, 23);">A Girl Who No Longer Walks Long Distances to Collect Water</h2>
+          <p style="font-size: 16px; line-height: 1.6; color: rgb(74, 64, 54); margin-top: 16px; max-width: 38em;">Ten-year-old Arezo used to walk three hours a day for water. Now a solar-powered tap sits right outside her home — in her own words.</p>
+          <span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-family: 'Spline Sans Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: rgb(36, 28, 23); border-bottom: 1.5px solid rgb(36, 28, 23); padding-bottom: 3px;">Read her story →</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: min(100%, 420px); align-self: stretch; min-height: 300px; position: relative; order: 2;">
+          <img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/arezo-story.jpg" alt="Arezo, 10, fills a water container at the new solar-powered tap outside her home in Muslim Abad village, Ghor" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center 25%;">
+          <div style="position: absolute; top: 0px; left: 0px; height: 5px; width: 100%; background: rgb(36, 28, 23);"></div>
+        </div>
+      </a>
+
+
       <!-- Article: From Noodles to Nation-Building (post 916) -->
       <a href="/from-noodles-to-nation-building-the-indomie-story/" class="scpf" style="text-decoration: none; color: inherit; display: flex; flex-wrap: wrap; gap: clamp(24px, 4vw, 52px); align-items: center; background: rgb(255, 255, 255); border: 1px solid rgb(228, 216, 198); border-radius: 6px; overflow: hidden;">
         <div style="flex: 1 1 420px; min-width: min(100%, 420px); align-self: stretch; min-height: 300px; position: relative;">
