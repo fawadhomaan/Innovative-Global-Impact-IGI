@@ -693,7 +693,7 @@ function igi_cookie_consent_banner() {
 </style>
 <div id="igi-cc" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
 	<h4>We value your privacy</h4>
-	<p>We use cookies to improve your experience and understand how our site is used. You can accept or decline non-essential cookies.</p>
+	<p>We use cookies to improve your experience and understand how our site is used. You can accept or decline non-essential cookies. See our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</p>
 	<div class="igi-cc__row">
 		<button type="button" class="igi-cc__accept">Accept</button>
 		<button type="button" class="igi-cc__decline">Decline</button>
