@@ -310,11 +310,11 @@
         <a class="igi-partner" href="https://www.aseelapp.com" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-aseel.png" alt="Aseel logo" loading="lazy"><span class="igi-partner__name">Aseel</span></a>
         <a class="igi-partner" href="https://unisfere.com" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-unisfere.png" alt="Unisfere logo" loading="lazy"><span class="igi-partner__name">Unisfere</span></a>
         <a class="igi-partner" href="https://nixaa.co" target="_blank" rel="noopener"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-nixaa.png" alt="Nixaa Group logo" loading="lazy"><span class="igi-partner__name">Nixaa Group</span></a>
-        <a class="igi-partner" href="https://www.instagram.com/orzalanatural" target="_blank" rel="noopener"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
+        <a class="igi-partner" href="https://www.facebook.com/p/Orzala-Naturals-100064323476079/" target="_blank" rel="noopener"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
         <a class="igi-partner" href="https://www.aseelapp.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-aseel.png" alt="" loading="lazy"><span class="igi-partner__name">Aseel</span></a>
         <a class="igi-partner" href="https://unisfere.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-unisfere.png" alt="" loading="lazy"><span class="igi-partner__name">Unisfere</span></a>
         <a class="igi-partner" href="https://nixaa.co" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://innovativeglobalimpact.org/wp-content/uploads/2026/12/partner-nixaa.png" alt="" loading="lazy"><span class="igi-partner__name">Nixaa Group</span></a>
-        <a class="igi-partner" href="https://www.instagram.com/orzalanatural" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
+        <a class="igi-partner" href="https://www.facebook.com/p/Orzala-Naturals-100064323476079/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span class="igi-partner__word">Orzala Natural</span><span class="igi-partner__name">Natural products</span></a>
       </div>
     </div>
   </section>

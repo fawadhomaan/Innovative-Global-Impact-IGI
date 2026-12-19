@@ -667,3 +667,61 @@ function igi_handle_contact() {
 }
 add_action( 'admin_post_nopriv_igi_contact', 'igi_handle_contact' );
 add_action( 'admin_post_igi_contact', 'igi_handle_contact' );
+
+/**
+ * Cookie consent notice.
+ *
+ * A lightweight, first-party cookie banner shown site-wide to every visitor on
+ * their first visit. The choice is remembered in localStorage and a cookie
+ * (igi_cookie_consent = accepted|declined) for ~180 days, so it does not reshow.
+ * Output in wp_footer; show/hide is decided client-side, so it is cache-safe
+ * (WP Fastest Cache can serve the page and the banner still behaves per visitor).
+ */
+function igi_cookie_consent_banner() {
+	?>
+<style>
+#igi-cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:460px;background:#faf8f4;color:#2a231d;border:1px solid #e4d8c6;border-radius:14px;box-shadow:0 12px 44px rgba(23,18,14,.22);padding:20px 22px;font-family:"Hanken Grotesk",system-ui,sans-serif;}
+@media(min-width:520px){#igi-cc{left:24px;right:auto;bottom:24px;}}
+#igi-cc h4{font-family:Newsreader,serif;font-weight:500;font-size:19px;line-height:1.2;margin:0 0 8px;color:#241c17;}
+#igi-cc p{font-size:14px;line-height:1.55;margin:0 0 16px;color:#4a4238;}
+#igi-cc .igi-cc__row{display:flex;gap:10px;flex-wrap:wrap;}
+#igi-cc button{font-family:"Spline Sans Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.03em;border-radius:999px;padding:11px 22px;cursor:pointer;border:1px solid #241c17;line-height:1;}
+#igi-cc .igi-cc__accept{background:#241c17;color:#faf8f4;}
+#igi-cc .igi-cc__decline{background:transparent;color:#241c17;}
+#igi-cc .igi-cc__accept:hover{background:#000;}
+#igi-cc .igi-cc__decline:hover{background:#efe8dc;}
+</style>
+<div id="igi-cc" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
+	<h4>We value your privacy</h4>
+	<p>We use cookies to improve your experience and understand how our site is used. You can accept or decline non-essential cookies.</p>
+	<div class="igi-cc__row">
+		<button type="button" class="igi-cc__accept">Accept</button>
+		<button type="button" class="igi-cc__decline">Decline</button>
+	</div>
+</div>
+<script>
+(function(){
+	var KEY='igi_cookie_consent';
+	function read(){
+		try{var v=localStorage.getItem(KEY);if(v)return v;}catch(e){}
+		var m=document.cookie.match(/(?:^|;\s*)igi_cookie_consent=([^;]+)/);
+		return m?m[1]:null;
+	}
+	function save(v){
+		try{localStorage.setItem(KEY,v);}catch(e){}
+		try{var d=new Date();d.setTime(d.getTime()+180*86400000);
+			document.cookie=KEY+'='+v+';expires='+d.toUTCString()+';path=/;SameSite=Lax';}catch(e){}
+	}
+	var el=document.getElementById('igi-cc');
+	if(!el)return;
+	if(read()){return;}
+	el.hidden=false;
+	function close(v){save(v);el.hidden=true;
+		try{document.dispatchEvent(new CustomEvent('igi:consent',{detail:v}));}catch(e){}}
+	el.querySelector('.igi-cc__accept').addEventListener('click',function(){close('accepted');});
+	el.querySelector('.igi-cc__decline').addEventListener('click',function(){close('declined');});
+})();
+</script>
+	<?php
+}
+add_action( 'wp_footer', 'igi_cookie_consent_banner' );
