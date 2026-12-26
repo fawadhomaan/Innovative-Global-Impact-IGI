@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Hero — Home (the turn)
+ * Title: Hero, Home (the turn)
  * Slug: igi/hero-home
  * Categories: igi
  * Description: Typographic thesis over one dignified landscape photograph.
@@ -20,7 +20,7 @@ $igi_img = get_template_directory_uri() . '/assets/images/ghor-landscape-village
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.25rem","lineHeight":"1.55"}}} -->
-		<p style="font-size:1.25rem;line-height:1.55">We reduce poverty by building sustainable local economies — investing in education, entrepreneurship, and opportunity so communities can thrive on their own. Proved through locally-run pilots, built to scale. Not relief. Independence.</p>
+		<p style="font-size:1.25rem;line-height:1.55">We reduce poverty by building sustainable local economies, investing in education, entrepreneurship, and opportunity so communities can thrive on their own. Proved through locally-run pilots, built to scale. Not relief. Independence.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:buttons {"style":{"spacing":{"blockGap":"0.85rem","margin":{"top":"0.5rem"}}},"layout":{"type":"flex","flexWrap":"wrap"}} -->

@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Ported design — article-water
+ * Title: Ported design, article-water
  * Slug: igi/port-article-water
  * Inserter: no
  */
@@ -12,7 +12,7 @@
 
   
 
-  <article data-dc-tpl="15" id="main" data-screen-label="Article — Water">
+  <article data-dc-tpl="15" id="main" data-screen-label="Article, Water">
   
   <header data-dc-tpl="16" style="position: relative; min-height: clamp(440px, 62vh, 600px); display: flex; align-items: flex-end; background: rgb(23, 18, 14);">
     <img data-dc-tpl="17" src="/wp-content/themes/igi/assets/images/ghor-water-truck-01.webp" alt="Families filling jerrycans from a water tanker in Ghor" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
@@ -25,13 +25,13 @@
 
   
   <div data-dc-tpl="24" style="max-width: 720px; margin: 0px auto; padding: clamp(48px, 6vw, 80px) clamp(20px, 5vw, 40px) clamp(32px, 4vw, 48px);">
-    <p data-dc-tpl="25" style="font-family: Newsreader, serif; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.5; color: rgb(42, 35, 29); margin-bottom: 30px;">Ghor is one of Afghanistan's most isolated provinces — and one the world keeps passing over. Our first pilot sets out to fix something that should never have been left this long: a reliable supply of clean water.</p>
+    <p data-dc-tpl="25" style="font-family: Newsreader, serif; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.5; color: rgb(42, 35, 29); margin-bottom: 30px;">Ghor is one of Afghanistan's most isolated provinces, and one the world keeps passing over. Our first pilot sets out to fix something that should never have been left this long: a reliable supply of clean water.</p>
 
     <p data-dc-tpl="26" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 22px;">Families here are scattered across steep mountain terrain. Women and children spend hours each day walking to collect water that is often unsafe to drink, and round after round of humanitarian aid has passed the province by. Its geography and poverty keep it off the map for the kind of lasting infrastructure other places take for granted.</p>
     <p data-dc-tpl="27" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 36px;">We don't think the answer is another delivery truck. We think it's engineering.</p>
 
     <h2 data-dc-tpl="28" data-rev="" style="font-family: Newsreader, serif; font-weight: 500; font-size: clamp(24px, 2.8vw, 32px); line-height: 1.16; color: rgb(36, 28, 23); margin: 14px 0px 16px;">How the system works</h2>
-    <p data-dc-tpl="29" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 22px;">The Smart Water Pipeline is a frugal, off-grid design with four parts. Solar-powered pumping lifts groundwater — no diesel, no grid. It fills elevated storage tanks placed on high ground, which hold a reserve and build pressure. From there, gravity carries water downhill through a distribution network to homes, so the system costs almost nothing to run. And IoT sensors watch for leaks and track flow, so performance is measurable and accountable from day one.</p>
+    <p data-dc-tpl="29" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 22px;">The Smart Water Pipeline is a frugal, off-grid design with four parts. Solar-powered pumping lifts groundwater, no diesel, no grid. It fills elevated storage tanks placed on high ground, which hold a reserve and build pressure. From there, gravity carries water downhill through a distribution network to homes, so the system costs almost nothing to run. And IoT sensors watch for leaks and track flow, so performance is measurable and accountable from day one.</p>
 
     <figure data-dc-tpl="30" data-rev="" style="margin: 36px 0px;">
       <img data-dc-tpl="31" src="/wp-content/themes/igi/assets/images/ghor-water-families-waiting.jpg" alt="Children waiting beside dozens of colorful water jerrycans" style="width: 100%; border-radius: 4px; display: block;">
@@ -39,11 +39,11 @@
     </figure>
 
     <blockquote data-dc-tpl="33" data-rev="" style="margin: 40px 0px; padding-left: 24px; border-left: 3px solid rgb(36, 28, 23);">
-      <p data-dc-tpl="34" style="font-family: Newsreader, serif; font-style: italic; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.35; color: rgb(36, 28, 23);">This isn't water delivery. It's the correction of a geographic inequality — permanent, locally-run infrastructure for a province the world keeps forgetting.</p>
+      <p data-dc-tpl="34" style="font-family: Newsreader, serif; font-style: italic; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.35; color: rgb(36, 28, 23);">This isn't water delivery. It's the correction of a geographic inequality, permanent, locally-run infrastructure for a province the world keeps forgetting.</p>
     </blockquote>
 
     <h2 data-dc-tpl="35" data-rev="" style="font-family: Newsreader, serif; font-weight: 500; font-size: clamp(24px, 2.8vw, 32px); line-height: 1.16; color: rgb(36, 28, 23); margin: 14px 0px 16px;">Built to stay</h2>
-    <p data-dc-tpl="36" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 22px;">A system only matters if it keeps working after we leave. A paid local technician will run and maintain the pipeline, so the knowledge stays in the community and the infrastructure stays standing. As the pilot moves forward, we'll publish what we build and what we measure — openly, here on this page.</p>
+    <p data-dc-tpl="36" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 22px;">A system only matters if it keeps working after we leave. A paid local technician will run and maintain the pipeline, so the knowledge stays in the community and the infrastructure stays standing. As the pilot moves forward, we'll publish what we build and what we measure, openly, here on this page.</p>
     <p data-dc-tpl="37" style="font-size: 17.5px; line-height: 1.72; color: rgb(58, 52, 44); margin-bottom: 8px;">If it works in one of the hardest places on earth, it can work in the next one.</p>
   </div>
 

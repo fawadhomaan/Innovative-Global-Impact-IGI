@@ -11,7 +11,7 @@ $igi_home = home_url( '/' );
 /*
  * Primary navigation. The logo is the Home link, so "Home" is intentionally not
  * a separate text item (matches the approved design). The same <nav> is the
- * inline desktop menu and — below the mobile breakpoint — the dark dropdown
+ * inline desktop menu and, below the mobile breakpoint, the dark dropdown
  * panel toggled by the hamburger (see .igi-nav rules in assets/css/igi.css and
  * the toggle in assets/js/igi-header.js).
  */
@@ -32,7 +32,7 @@ $igi_here = isset( $_SERVER['REQUEST_URI'] )
 	     transparent→solid swap can't flash. -->
 	<!-- wp:html -->
 	<div class="igi-header__inner">
-		<a class="igi-logo" href="<?php echo esc_url( $igi_home ); ?>" aria-label="Innovative Global Impact — home">
+		<a class="igi-logo" href="<?php echo esc_url( $igi_home ); ?>" aria-label="Innovative Global Impact, home">
 			<img class="igi-logo__white" src="<?php echo esc_url( $igi_uri . '/assets/images/igi-logo-white.png' ); ?>" alt="Innovative Global Impact" width="367" height="104" />
 			<img class="igi-logo__ink" src="<?php echo esc_url( $igi_uri . '/assets/images/igi-logo-ink.png' ); ?>" alt="" aria-hidden="true" width="367" height="104" />
 		</a>

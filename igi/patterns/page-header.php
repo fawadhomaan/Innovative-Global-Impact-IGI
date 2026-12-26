@@ -3,7 +3,7 @@
  * Title: Page header (title over landscape)
  * Slug: igi/page-header
  * Inserter: no
- * Description: Generic interior-page hero — the dignified landscape shot + page title.
+ * Description: Generic interior-page hero, the dignified landscape shot + page title.
  */
 $igi_img = get_template_directory_uri() . '/assets/images/ghor-water-road-context.jpg';
 // Give the Vacancies page its own interior hero so it doesn't share Team's.

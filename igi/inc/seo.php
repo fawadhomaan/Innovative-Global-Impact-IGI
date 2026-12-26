@@ -31,7 +31,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 function igi_default_description() {
 	return apply_filters(
 		'igi_default_description',
-		'Innovative Global Impact is a nonprofit building sustainable local economies in rural Afghanistan — through education, entrepreneurship, and access to opportunity. Not relief. Independence.'
+		'Innovative Global Impact is a nonprofit building sustainable local economies in rural Afghanistan, through education, entrepreneurship, and access to opportunity. Not relief. Independence.'
 	);
 }
 
@@ -43,11 +43,11 @@ function igi_default_description() {
  */
 function igi_page_descriptions() {
 	return apply_filters( 'igi_page_descriptions', array(
-		'about'    => 'How and why we build systems that last — Innovative Global Impact replaces short-term aid with durable, locally-run economies across rural Afghanistan.',
-		'our-work' => 'Our program models — microenterprise, agriculture, and youth opportunity. What Innovative Global Impact builds in Afghan communities, and what changes because of it.',
-		'campaigns'=> 'Three frugal, off-grid pilots in Afghanistan: clean water and off-grid newborn care in Ghor, and a women\'s distillation initiative in Nangarhar. Fund a pilot — any amount.',
-		'contact'  => 'Get in touch with Innovative Global Impact — partner with us, support a pilot, or learn how we build sustainable local economies in rural Afghanistan.',
-		'news'     => 'Field notes and updates from Innovative Global Impact\'s pilots in Afghanistan — water access, newborn survival, and women\'s economic opportunity.',
+		'about'    => 'How and why we build systems that last. Innovative Global Impact replaces short-term aid with durable, locally-run economies across rural Afghanistan.',
+		'our-work' => 'Our program models: microenterprise, agriculture, and youth opportunity. What Innovative Global Impact builds in Afghan communities, and what changes because of it.',
+		'campaigns'=> 'Three frugal, off-grid pilots in Afghanistan: clean water and off-grid newborn care in Ghor, and a women\'s distillation initiative in Nangarhar. Fund a pilot, any amount.',
+		'contact'  => 'Get in touch with Innovative Global Impact. Partner with us, support a pilot, or learn how we build sustainable local economies in rural Afghanistan.',
+		'news'     => 'Field notes and updates from Innovative Global Impact\'s pilots in Afghanistan: water access, newborn survival, and women\'s economic opportunity.',
 	) );
 }
 
@@ -147,7 +147,7 @@ function igi_og_image() {
 		'url'    => get_template_directory_uri() . $rel,
 		'width'  => 1200,
 		'height' => 630,
-		'alt'    => 'Innovative Global Impact — field work in rural Afghanistan',
+		'alt'    => 'Innovative Global Impact, field work in rural Afghanistan',
 	);
 	if ( file_exists( $path ) ) {
 		$size = @getimagesize( $path ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
@@ -442,7 +442,7 @@ add_action( 'wp_head', 'igi_render_jsonld', 6 );
  * --------------------------------------------------------------------------- */
 
 function igi_document_title_separator() {
-	return '–'; // en dash
+	return '|'; // title separator
 }
 add_filter( 'document_title_separator', 'igi_document_title_separator' );
 

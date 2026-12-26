@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Home — Flagship pilots (dark band)
+ * Title: Home, Flagship pilots (dark band)
  * Slug: igi/three-pilots
  * Categories: igi
  * Description: The three Afghanistan pilots on a dark photographic band.

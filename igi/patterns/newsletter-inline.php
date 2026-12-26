@@ -1,11 +1,11 @@
 <?php
 /**
- * Title: Newsletter — inline form
+ * Title: Newsletter, inline form
  * Slug: igi/newsletter-inline
  * Inserter: no
  *
  * Placeholder markup. Re-wire `action` / fields to the chosen provider
- * (Mailchimp or other — » CONFIRM, brief §14.8).
+ * (Mailchimp or other, » CONFIRM, brief §14.8).
  */
 ?>
 <!-- wp:html -->

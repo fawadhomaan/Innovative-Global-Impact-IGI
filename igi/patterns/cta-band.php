@@ -1,9 +1,9 @@
 <?php
 /**
- * Title: CTA — Fund a pilot (dark band)
+ * Title: CTA, Fund a pilot (dark band)
  * Slug: igi/cta-band
  * Categories: igi
- * Description: Recurring dark photographic "fund a pilot" CTA. Open-ended — no goal.
+ * Description: Recurring dark photographic "fund a pilot" CTA. Open-ended, no goal.
  */
 $igi_img = get_template_directory_uri() . '/assets/images/ghor-water-jerrycans-children.jpg';
 ?>

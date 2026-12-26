@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Home — What we do (program models)
+ * Title: Home, What we do (program models)
  * Slug: igi/what-we-do
  * Categories: igi
  * Description: The transferable program models, separate from the flagship pilots.
@@ -30,21 +30,21 @@
 		<div class="wp-block-column is-vertically-aligned-stretch igi-model">
 			<!-- wp:paragraph {"className":"igi-eyebrow"} --><p class="igi-eyebrow"><span class="igi-eyebrow__no">Model 01</span> · In development</p><!-- /wp:paragraph -->
 			<!-- wp:heading {"level":3,"fontSize":"large"} --><h3 class="wp-block-heading has-large-font-size">Women-led microenterprise</h3><!-- /wp:heading -->
-			<!-- wp:paragraph --><p>Skills training, mentorship, and access to resources so women can launch and grow small, locally-rooted businesses — strengthening household income and local ownership.</p><!-- /wp:paragraph -->
+			<!-- wp:paragraph --><p>Skills training, mentorship, and access to resources so women can launch and grow small, locally-rooted businesses, strengthening household income and local ownership.</p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"verticalAlignment":"stretch","className":"igi-model"} -->
 		<div class="wp-block-column is-vertically-aligned-stretch igi-model">
 			<!-- wp:paragraph {"className":"igi-eyebrow"} --><p class="igi-eyebrow"><span class="igi-eyebrow__no">Model 02</span> · In development</p><!-- /wp:paragraph -->
 			<!-- wp:heading {"level":3,"fontSize":"large"} --><h3 class="wp-block-heading has-large-font-size">Agriculture &amp; local production</h3><!-- /wp:heading -->
-			<!-- wp:paragraph --><p>Education, tools, and market connections for farmers and producers — strengthening local value chains to unlock sustainable demand and fair pricing.</p><!-- /wp:paragraph -->
+			<!-- wp:paragraph --><p>Education, tools, and market connections for farmers and producers, strengthening local value chains to unlock sustainable demand and fair pricing.</p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"verticalAlignment":"stretch","className":"igi-model"} -->
 		<div class="wp-block-column is-vertically-aligned-stretch igi-model">
 			<!-- wp:paragraph {"className":"igi-eyebrow"} --><p class="igi-eyebrow"><span class="igi-eyebrow__no">Model 03</span> · In development</p><!-- /wp:paragraph -->
 			<!-- wp:heading {"level":3,"fontSize":"large"} --><h3 class="wp-block-heading has-large-font-size">Youth skills &amp; workforce</h3><!-- /wp:heading -->
-			<!-- wp:paragraph --><p>Practical skills aligned with local employment and entrepreneurship — raising young people's long-term earning potential and economic participation.</p><!-- /wp:paragraph -->
+			<!-- wp:paragraph --><p>Practical skills aligned with local employment and entrepreneurship, raising young people's long-term earning potential and economic participation.</p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 	</div>

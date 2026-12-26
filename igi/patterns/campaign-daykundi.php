@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Campaign — Daykundi (Opportunity)
+ * Title: Campaign, Daykundi (Opportunity)
  * Slug: igi/campaign-daykundi
  * Categories: igi-campaigns
  * Description: Where Poverty Becomes Opportunity. Sub-accent Marigold.
- *   NO imagery yet (brief §7e) — type-led by design; do not substitute water photos.
+ *   NO imagery yet (brief §7e), type-led by design; do not substitute water photos.
  */
 ?>
 <!-- wp:group {"className":"igi-section igi-campaign igi-campaign--marigold igi-band-adobe","align":"full","anchor":"daykundi","layout":{"type":"constrained","contentSize":"1280px"}} -->
@@ -22,10 +22,10 @@
 			<p class="igi-eyebrow igi-eyebrow--mute" style="margin-top:0">The Women's Attar Collective</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p>In the mountains of Daykundi, women hold real skill and strong community ties, surrounded by rich natural resources — and almost no way to earn from any of it. Isolation has turned genuine potential into stagnation.</p>
+			<p>In the mountains of Daykundi, women hold real skill and strong community ties, surrounded by rich natural resources, and almost no way to earn from any of it. Isolation has turned genuine potential into stagnation.</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p>The collective turns that around: women produce high-value, alcohol-free natural attar from locally grown flowers, working under shared branding, packaging and cooperative production — a women-led micro-industry, not income support.</p>
+			<p>The collective turns that around: women produce high-value, alcohol-free natural attar from locally grown flowers, working under shared branding, packaging and cooperative production, a women-led micro-industry, not income support.</p>
 			<!-- /wp:paragraph -->
 			<?php echo igi_donate( array( 'style' => '', 'label' => 'Donate to the Attar Collective', 'anchor' => 'daykundi' ) ); // phpcs:ignore ?>
 		</div>
@@ -41,7 +41,7 @@
 				<!-- wp:paragraph {"className":"igi-eyebrow igi-eyebrow--mute"} -->
 				<p class="igi-eyebrow igi-eyebrow--mute">Daykundi, Afghanistan</p>
 				<!-- /wp:paragraph -->
-				<!-- Imagery to be sourced/shot — do not substitute Ghor water photos (brief §7e). -->
+				<!-- Imagery to be sourced/shot, do not substitute Ghor water photos (brief §7e). -->
 			</div>
 			<!-- /wp:group -->
 		</div>
