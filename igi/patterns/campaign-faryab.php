@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Campaign — Faryab (Survival)
+ * Title: Campaign, Faryab (Survival)
  * Slug: igi/campaign-faryab
  * Categories: igi-campaigns
  * Description: When Birth Becomes Survival. Sub-accent Ember Clay.
- *   NO imagery yet (brief §7e) — type-led by design; do not substitute water photos.
+ *   NO imagery yet (brief §7e), type-led by design; do not substitute water photos.
  */
 ?>
 <!-- wp:group {"className":"igi-section igi-campaign igi-campaign--ember","align":"full","anchor":"faryab","layout":{"type":"constrained","contentSize":"1280px"}} -->
@@ -22,7 +22,7 @@
 				<!-- wp:paragraph {"className":"igi-eyebrow igi-eyebrow--mute"} -->
 				<p class="igi-eyebrow igi-eyebrow--mute">Faryab, Afghanistan</p>
 				<!-- /wp:paragraph -->
-				<!-- Imagery to be sourced/shot — do not substitute Ghor water photos (brief §7e). -->
+				<!-- Imagery to be sourced/shot, do not substitute Ghor water photos (brief §7e). -->
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -38,7 +38,7 @@
 			<p class="igi-eyebrow igi-eyebrow--mute" style="margin-top:0">The Frugal Maternity Care Pilot</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p>In Faryab, newborns are dying from causes that have nothing to do with medical complexity — cold, missing equipment, and clinics that lose power. It is a quiet emergency: survivable births that end in loss because the system fails at the moment it's needed most.</p>
+			<p>In Faryab, newborns are dying from causes that have nothing to do with medical complexity, cold, missing equipment, and clinics that lose power. It is a quiet emergency: survivable births that end in loss because the system fails at the moment it's needed most.</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
 			<p>The pilot answers with off-grid engineering: electricity-free, phase-change infant warmers; solar-supported oxygen; and a paid local biomedical technician so the equipment keeps working long after it's installed.</p>

@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Campaign — Ghor (Water)
+ * Title: Campaign, Ghor (Water)
  * Slug: igi/campaign-ghor
  * Categories: igi-campaigns
  * Description: Water That Never Reaches Them. Sub-accent Water Blue. Has imagery.
@@ -23,7 +23,7 @@ $igi_img = get_template_directory_uri() . '/assets/images/ghor-water-jerrycans-c
 			<p>Ghor is one of Afghanistan's most isolated provinces. Families are scattered across steep mountain terrain, and women and children spend hours each day walking to collect water that often isn't safe to drink. Round after round of aid has passed Ghor by.</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p>The pilot changes that with engineering, not trucking: solar-powered pumping lifts water into elevated storage tanks, gravity carries it down a distribution network, and IoT leak sensors keep the system efficient and accountable. This isn't water delivery — it's the correction of a geographic inequality.</p>
+			<p>The pilot changes that with engineering, not trucking: solar-powered pumping lifts water into elevated storage tanks, gravity carries it down a distribution network, and IoT leak sensors keep the system efficient and accountable. This isn't water delivery, it's the correction of a geographic inequality.</p>
 			<!-- /wp:paragraph -->
 			<?php echo igi_donate( array( 'style' => 'igi-water', 'label' => 'Donate to the Water Pipeline', 'anchor' => 'ghor' ) ); // phpcs:ignore ?>
 		</div>

@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Campaigns — intro
+ * Title: Campaigns, intro
  * Slug: igi/campaigns-intro
  * Categories: igi-campaigns
  */
@@ -14,7 +14,7 @@
 	<h1 class="wp-block-heading has-xx-large-font-size">Three pilots. Three <em class="igi-turn">proofs</em>.</h1>
 	<!-- /wp:heading -->
 	<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.2rem","lineHeight":"1.55"}}} -->
-	<p style="font-size:1.2rem;line-height:1.55">Each pilot maps to one open-ended campaign. Give any amount, one-time or monthly — there's no goal and no cap, just permanent infrastructure built where systems have failed.</p>
+	<p style="font-size:1.2rem;line-height:1.55">Each pilot maps to one open-ended campaign. Give any amount, one-time or monthly, there's no goal and no cap, just permanent infrastructure built where systems have failed.</p>
 	<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

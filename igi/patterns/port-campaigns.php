@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Ported design — campaigns
+ * Title: Ported design, campaigns
  * Slug: igi/port-campaigns
  * Inserter: no
  *

@@ -5,6 +5,21 @@ block theme** (`igi/`) running on AWS Lightsail/Bitnami, with GiveWP for
 donations. This file is read automatically at the start of every session so a
 new chat knows how to connect to the live site and customize it.
 
+## Writing style (content voice) — IMPORTANT
+
+The site owner wants all visitor-facing copy to read as naturally human, not
+AI-generated. Follow this for every article, story, page, caption, social post,
+and any text written for this project:
+
+- **No em dashes or en dashes** (`—`, `–`, `&mdash;`, `&ndash;`). Use a comma,
+  a period, a colon, parentheses, or the word "to" (for ranges) instead.
+  Ordinary hyphens in compound words (solar-powered, 501(c)(3), off-grid) are
+  fine — only the long dashes are the problem.
+- Avoid other common "AI tells": overly balanced "not X, but Y" constructions,
+  "it's not just A, it's B", triplet lists everywhere, and stiff/robotic phrasing.
+- Keep it plain, concrete, and real. Short sentences. Say things the way a
+  person actually would.
+
 ## Live site
 
 - URL: https://innovativeglobalimpact.org

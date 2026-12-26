@@ -1,6 +1,6 @@
 <?php
 /**
- * Innovative Global Impact — block theme bootstrap.
+ * Innovative Global Impact, block theme bootstrap.
  *
  * Tokens are defined in theme.json. This file wires up the supplemental
  * component stylesheet, editor styles, self-hosted font preloading, custom
@@ -124,7 +124,7 @@ add_action( 'wp_head', 'igi_preload_fonts', 1 );
  * Custom block styles used by the design system.
  */
 function igi_register_block_styles() {
-	// Ghost / outline button (secondary CTA — "See our work").
+	// Ghost / outline button (secondary CTA, "See our work").
 	register_block_style( 'core/button', array(
 		'name'  => 'igi-ghost',
 		'label' => __( 'Ghost (outline)', 'igi' ),
@@ -133,11 +133,11 @@ function igi_register_block_styles() {
 	// Campaign-themed donate buttons (sub-accent fills).
 	register_block_style( 'core/button', array(
 		'name'  => 'igi-water',
-		'label' => __( 'Donate — Water Blue', 'igi' ),
+		'label' => __( 'Donate, Water Blue', 'igi' ),
 	) );
 	register_block_style( 'core/button', array(
 		'name'  => 'igi-ember',
-		'label' => __( 'Donate — Ember Clay', 'igi' ),
+		'label' => __( 'Donate, Ember Clay', 'igi' ),
 	) );
 
 	// Quiet, hairline-edged content card.
@@ -174,7 +174,7 @@ function igi_register_pattern_categories() {
 add_action( 'init', 'igi_register_pattern_categories' );
 
 /**
- * Body classes — flag whether GiveWP is active so the donate pattern can
+ * Body classes, flag whether GiveWP is active so the donate pattern can
  * show either the real form button or a styled placeholder.
  */
 function igi_body_classes( $classes ) {
@@ -193,8 +193,7 @@ add_filter( 'body_class', 'igi_body_classes' );
  *
  * Every ported content view in this theme leads with one (home, the posts page,
  * single articles, and the four interior port pages), so the fixed header starts
- * transparent over it and turns solid on scroll. The genuinely light templates —
- * 404, search, archives, and plain page.html pages — return false, so the header
+ * transparent over it and turns solid on scroll. The genuinely light templates, * 404, search, archives, and plain page.html pages, return false, so the header
  * renders solid from load and the content clears the bar. Filterable for any new
  * page that does (or doesn't) ship a hero.
  */
@@ -214,9 +213,9 @@ function igi_givewp_active() {
 }
 
 /* -----------------------------------------------------------------------------
- * GiveWP donate wiring — maps each design Donate button to a GiveWP form, and
+ * GiveWP donate wiring, maps each design Donate button to a GiveWP form, and
  * opens that form in a themed modal. Edit the IDs in one place (or via the
- * `igi_give_form_map` option / filter — no code edit needed).
+ * `igi_give_form_map` option / filter, no code edit needed).
  * --------------------------------------------------------------------------- */
 
 /**
@@ -228,7 +227,7 @@ function igi_give_forms() {
 		'ghor'     => 747, // Water that never reaches them
 		'daykundi' => 749, // Where poverty becomes opportunity
 		'faryab'   => 751, // When birth becomes survival
-		'general'  => 137, // default — header, footer, generic CTAs
+		'general'  => 137, // default, header, footer, generic CTAs
 	);
 	$opt = get_option( 'igi_give_form_map', array() );
 	$map = wp_parse_args( is_array( $opt ) ? $opt : array(), $defaults );
@@ -266,7 +265,7 @@ function igi_render_donate_modals() {
 	// the full slug -> ID map. Buttons inserted through a block pattern (e.g. the
 	// campaign cards in igi/port-campaigns) can have their data-igi-give attribute
 	// served from WordPress's cached pattern HTML without re-running the PHP that
-	// registers the modal — so relying on the side-effect alone leaves those
+	// registers the modal, so relying on the side-effect alone leaves those
 	// modals unrendered and the buttons fall through to their href="#". Always
 	// rendering a modal for every mapped form guarantees each button has its
 	// target. Modals are hidden with lazy iframes, so the extra ones cost nothing.
@@ -300,7 +299,7 @@ add_action( 'wp_footer', 'igi_render_donate_modals', 99 );
 /**
  * Render a brand-styled, open-ended Donate container for one campaign.
  *
- * We DO NOT build form internals — GiveWP renders the modal/iframe. This
+ * We DO NOT build form internals, GiveWP renders the modal/iframe. This
  * outputs the styled button + an open-ended note, and (when GiveWP isn't
  * active yet) a dashed placeholder explaining how to wire the campaign.
  *
@@ -315,7 +314,7 @@ add_action( 'wp_footer', 'igi_render_donate_modals', 99 );
 function igi_donate( $args = array() ) {
 	$args  = wp_parse_args( $args, array(
 		'style'  => '',
-		'label'  => 'Donate — any amount',
+		'label'  => 'Donate, any amount',
 		'anchor' => '',
 		'form'   => 0,
 	) );
@@ -335,7 +334,7 @@ function igi_donate( $args = array() ) {
 		</div>
 		<!-- /wp:buttons -->
 		<!-- wp:paragraph {"className":"igi-donate__note"} -->
-		<p class="igi-donate__note">Open-ended — give any amount, one-time or monthly. No goal, no cap.</p>
+		<p class="igi-donate__note">Open-ended, give any amount, one-time or monthly. No goal, no cap.</p>
 		<!-- /wp:paragraph -->
 		<?php if ( ! igi_givewp_active() ) : ?>
 		<!-- wp:html -->
@@ -372,7 +371,7 @@ add_action( 'template_redirect', 'igi_redirect_campaigns', 1 );
  * request reaching the server with a different Host header (e.g. an alternate or
  * spoofed domain) was once rendered and cached by WP Fastest Cache, so every
  * visitor was served asset URLs (CSS/JS/fonts) and links pointing at the wrong
- * domain — which 404'd and broke the header/nav, donate modals and more.
+ * domain, which 404'd and broke the header/nav, donate modals and more.
  *
  * Forcing the home/siteurl options to the canonical host makes WordPress emit the
  * right URLs no matter what Host header a request arrives with, so a stray request
@@ -392,7 +391,7 @@ add_filter( 'option_siteurl', 'igi_force_canonical_url' );
  * Branded chrome for the GiveWP single donation-form pages (/donations/<slug>/).
  *
  * GiveWP renders those pages with a minimal get_header()/get_footer(), so the
- * block theme's nav, hero and footer never appear — leaving a bare site-title
+ * block theme's nav, hero and footer never appear, leaving a bare site-title
  * and a naked form. This injects a branded top bar, a campaign hero with a live
  * goal bar, an "other campaigns" strip and a footer, and places them around the
  * form client-side (the form is a stable anchor: .root-data-givewp-embed).
@@ -549,7 +548,7 @@ GSJS;
 add_action( 'wp_footer', 'igi_give_single_chrome', 20 );
 
 /**
- * Meta (Facebook) Pixel — base code on all front-end pages.
+ * Meta (Facebook) Pixel, base code on all front-end pages.
  *
  * Fires PageView on every page, which builds the audience of site visitors so
  * ads can retarget them and Meta can optimise delivery. Dataset "IGI Market

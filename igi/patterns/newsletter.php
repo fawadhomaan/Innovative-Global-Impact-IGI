@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Newsletter — section
+ * Title: Newsletter, section
  * Slug: igi/newsletter
  * Categories: igi
  */
@@ -15,7 +15,7 @@
 			<h2 class="wp-block-heading has-large-font-size">Follow the pilots as they're built.</h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem"}}} -->
-			<p style="font-size:1.0625rem">Occasional field updates — what we built, what we measured, what's next. No spam.</p>
+			<p style="font-size:1.0625rem">Occasional field updates, what we built, what we measured, what's next. No spam.</p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

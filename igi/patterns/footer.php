@@ -21,7 +21,7 @@ $igi_year = wp_date( 'Y' );
 			<figure class="wp-block-image" style="margin-bottom:1rem;width:200px"><a href="<?php echo esc_url( $igi_home ); ?>"><img src="<?php echo esc_url( $igi_uri . '/assets/images/igi-logo-white.png' ); ?>" alt="Innovative Global Impact" width="367" height="104"/></a></figure>
 			<!-- /wp:image -->
 			<!-- wp:paragraph {"style":{"typography":{"fontSize":"1rem","lineHeight":"1.6"},"spacing":{"margin":{"right":"2rem"}}}} -->
-			<p style="margin-right:2rem;font-size:1rem;line-height:1.6">Reducing poverty by building sustainable local economies — through education, entrepreneurship, and access to opportunity. Proved through pilots, built to scale.</p>
+			<p style="margin-right:2rem;font-size:1rem;line-height:1.6">Reducing poverty by building sustainable local economies, through education, entrepreneurship, and access to opportunity. Proved through pilots, built to scale.</p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

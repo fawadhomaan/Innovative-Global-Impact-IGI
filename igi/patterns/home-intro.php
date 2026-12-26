@@ -1,9 +1,9 @@
 <?php
 /**
- * Title: Home — Why we exist
+ * Title: Home, Why we exist
  * Slug: igi/home-intro
  * Categories: igi
- * Description: Two-column thesis — eyebrow left, the mission statement right.
+ * Description: Two-column thesis, eyebrow left, the mission statement right.
  */
 ?>
 <!-- wp:group {"className":"igi-section","align":"full","layout":{"type":"constrained","contentSize":"1280px"}} -->
